@@ -50,3 +50,10 @@ An LLM powered ChatCSV Streamlit app so you can chat with your CSV files.
  There's already a .gitignore file with .env mentioned in it. If not, make one. <br>
  Remaining code remains the same.
 
+---
+
+## About AI Anytime
+
+This project is by [AI Anytime](https://aianytime.net). Tutorials are on [YouTube](https://www.youtube.com/@AIAnytime).
+
+Related reading: [Is RAG still relevant?](https://aianytime.net/blog/rag-is-not-dead)
